@@ -1,0 +1,773 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f5f5f5;
+
+    color: #111;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 60px;
+
+    background: #000;
+
+    color: white;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+/* Logo */
+
+.logo a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+
+nav a:hover {
+    color: #aaa;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+
+    /*
+        Background image
+
+        Make sure you have:
+
+        images/hero.jpg
+    */
+
+    background-image:
+
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+
+        url("images/hero.png");
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+
+    color: white;
+
+    position: relative;
+}
+
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 850px;
+
+    padding: 20px;
+
+    animation: heroFade 1s ease;
+}
+
+
+/* Hero Label */
+
+.hero-label {
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Hero Heading */
+
+.hero h2 {
+    font-size: 70px;
+
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+}
+
+
+/* Hero Description */
+
+.hero-description {
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    color: #eee;
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+
+.hero-button {
+    display: inline-block;
+
+    padding: 15px 40px;
+
+    background: white;
+
+    color: black;
+
+    text-decoration: none;
+
+    border: 2px solid white;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+    transition: all 0.3s ease;
+}
+
+
+.hero-button:hover {
+    background: transparent;
+
+    color: white;
+
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   HERO ANIMATION
+========================= */
+
+@keyframes heroFade {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   BRAND STORY
+========================= */
+
+.brand-story {
+    padding: 110px 10%;
+
+    background: #111;
+
+    color: white;
+}
+
+
+.brand-content {
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+/* Section Label */
+
+.section-label {
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: #999;
+
+    font-weight: bold;
+}
+
+
+/* Brand Heading */
+
+.brand-story h2 {
+    font-size: 50px;
+
+    margin: 20px 0 30px;
+
+    line-height: 1.1;
+}
+
+
+/* Brand Paragraph */
+
+.brand-story p {
+    font-size: 18px;
+
+    color: #ccc;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BRAND MOTTO
+========================= */
+
+.brand-motto {
+    border-left: 4px solid white;
+
+    padding: 20px 25px;
+
+    margin: 40px 0;
+}
+
+
+.brand-motto span {
+    font-size: 40px;
+
+    color: #777;
+}
+
+
+.brand-motto h3 {
+    font-size: 27px;
+
+    line-height: 1.4;
+
+    margin-top: 5px;
+}
+
+
+/* =========================
+   SHOP CATEGORIES
+========================= */
+
+.categories {
+    padding: 100px 8%;
+
+    text-align: center;
+
+    background: #f5f5f5;
+}
+
+
+.categories > h2 {
+    font-size: 42px;
+
+    margin-bottom: 50px;
+}
+
+
+/* Category Grid */
+
+.category-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* Category Card */
+
+.category-card {
+    position: relative;
+
+    height: 500px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Category Image */
+
+.category-card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* Image Hover */
+
+.category-card:hover img {
+    transform: scale(1.07);
+}
+
+
+/* Dark Overlay */
+
+.category-card::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 35%,
+        rgba(0, 0, 0, 0.85)
+    );
+
+    pointer-events: none;
+}
+
+
+/* Category Content */
+
+.category-content {
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding: 35px;
+
+    text-align: left;
+
+    color: white;
+
+    z-index: 2;
+}
+
+
+.category-content h3 {
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+
+.category-content a {
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-bottom: 2px solid white;
+
+    padding-bottom: 5px;
+
+    transition: 0.3s ease;
+}
+
+
+.category-content a:hover {
+    opacity: 0.7;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #000;
+
+    color: white;
+
+    padding: 65px 8% 25px;
+}
+
+
+.footer-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 40px;
+
+    margin-bottom: 40px;
+}
+
+
+.footer-section {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.footer-section h3 {
+    font-size: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.footer-section p {
+    color: #aaa;
+
+    line-height: 1.7;
+
+    max-width: 300px;
+}
+
+
+.footer-section a {
+    color: #aaa;
+
+    text-decoration: none;
+
+    margin-bottom: 12px;
+
+    transition: 0.3s ease;
+}
+
+
+.footer-section a:hover {
+    color: white;
+
+    transform: translateX(3px);
+}
+
+
+/* Footer Line */
+
+footer hr {
+    border: none;
+
+    border-top: 1px solid #333;
+
+    margin: 40px 0 20px;
+}
+
+
+/* Copyright */
+
+.copyright {
+    text-align: center;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 20px 30px;
+    }
+
+
+    nav {
+        gap: 15px;
+    }
+
+
+    nav a {
+        font-size: 14px;
+    }
+
+
+    .hero h2 {
+        font-size: 55px;
+    }
+
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+
+    .logo a {
+        font-size: 25px;
+    }
+
+
+    nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 10px 15px;
+    }
+
+
+    nav a {
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 80vh;
+
+        padding: 30px 15px;
+    }
+
+
+    .hero-label {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .hero h2 {
+        font-size: 43px;
+    }
+
+
+    .hero-description {
+        font-size: 17px;
+
+        line-height: 1.5;
+    }
+
+
+    /* Buttons */
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 12px;
+    }
+
+
+    .hero-button {
+        width: 220px;
+
+        text-align: center;
+    }
+
+
+    /* Brand Story */
+
+    .brand-story {
+        padding: 80px 7%;
+    }
+
+
+    .brand-story h2 {
+        font-size: 38px;
+    }
+
+
+    .brand-story p {
+        font-size: 16px;
+    }
+
+
+    .brand-motto h3 {
+        font-size: 22px;
+    }
+
+
+    /* Categories */
+
+    .categories {
+        padding: 80px 6%;
+    }
+
+
+    .categories > h2 {
+        font-size: 34px;
+    }
+
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .category-card {
+        height: 420px;
+    }
+
+
+    /* Footer */
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* =========================
+   SMALL PHONES
+========================= */
+
+@media (max-width: 500px) {
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+
+    .brand-story h2 {
+        font-size: 32px;
+    }
+
+
+    .category-card {
+        height: 380px;
+    }
+
+
+    .category-content h3 {
+        font-size: 24px;
+    }
+
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+}

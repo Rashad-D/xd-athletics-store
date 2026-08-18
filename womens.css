@@ -1,0 +1,182 @@
+/* =========================
+   WOMEN'S COLLECTION
+========================= */
+
+#womens {
+    padding: 80px 10%;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+#womens h2 {
+    font-size: 42px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+#womens > p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   WOMEN'S PRODUCT GRID
+========================= */
+
+.womens-products {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 35px;
+}
+
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.womens-products .product {
+    background: #fff;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+
+    padding-bottom: 20px;
+}
+
+.womens-products .product:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   PRODUCT IMAGE
+========================= */
+
+.womens-products .product img {
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+}
+
+.womens-products .product:hover img {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   PRODUCT NAME
+========================= */
+
+.womens-products .product h3 {
+    font-size: 20px;
+
+    line-height: 1.4;
+
+    color: #111;
+
+    margin: 20px 20px 10px;
+}
+
+
+/* =========================
+   PRODUCT PRICE
+========================= */
+
+.womens-products .product .price {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #000;
+
+    margin: 0 20px 20px;
+}
+
+
+/* =========================
+   VIEW PRODUCT BUTTON
+========================= */
+
+.womens-products .product button {
+    background-color: #000;
+
+    color: #fff;
+
+    border: none;
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.womens-products .product button:hover {
+    background-color: #444;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    #womens {
+        padding: 60px 5%;
+    }
+
+    #womens h2 {
+        font-size: 32px;
+    }
+
+    #womens > p {
+        font-size: 16px;
+    }
+
+    .womens-products {
+        grid-template-columns: 1fr;
+    }
+
+    .womens-products .product img {
+        height: 350px;
+    }
+
+    .womens-products .product h3 {
+        font-size: 20px;
+    }
+
+    .womens-products .product .price {
+        font-size: 18px;
+    }
+
+    .womens-products .product button {
+        width: 80%;
+    }
+
+}
